@@ -57,3 +57,11 @@ powershell -ExecutionPolicy Bypass -File .\legion-delete-empty.ps1 -ListOnly
 - Media extensions covered: mp4, mov, mkv, avi, wmv, m4v, webm, 3gp, mts, m2ts, flv; jpg, jpeg, png, gif, heic, heif, bmp, tif, tiff, webp, dng, cr2, nef, arw, raw.
 
 Use freely.
+
+## Donations
+
+If these tools saved you some time, donations are welcome in Monero (XMR):
+
+```
+4875Mj3ZVyXYiwhvcjnbNMWpqocBzyXDnL3bsBmkpJXcYLu4C6epuHwi4HyLwh9AJoJFNjfdxiKQnEHGQB5PKb5hK58mrro
+```
